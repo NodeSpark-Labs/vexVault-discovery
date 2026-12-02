@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "categories": [
+    "All",
+    "DeFi",
+    "Governance",
+    "Explorer",
+    "Tools"
+  ],
+  "featured": {
+    "id": "vexswap",
+    "eyebrow": "FEATURED · DEFI",
+    "title": "VexSwap DEX",
+    "description": "Instant token swaps on Vexanium with zero gas fees.",
+    "category": "DeFi",
+    "url": "https://vexswap.io",
+    "iconUrl": ""
+  },
+  "ecosystem": [
+    {
+      "id": "vexascan",
+      "name": "Vexascan",
+      "subtitle": "Real-time block explorer",
+      "category": "Explorer",
+      "url": "https://vexascan.com",
+      "icon": "explorer",
+      "iconUrl": ""
+    },
+    {
+      "id": "vexanium-governance",
+      "name": "Vexanium Governance",
+      "subtitle": "Vote Block Producers (21+ BPs)",
+      "category": "Governance",
+      "url": "vexvault://vote",
+      "icon": "vote",
+      "iconUrl": ""
+    },
+    {
+      "id": "vexanium-rex",
+      "name": "REX Resource Exchange",
+      "subtitle": "Buy, Sell, Savings & CPU/NET Loans",
+      "category": "DeFi",
+      "url": "vexvault://rex",
+      "icon": "rex",
+      "iconUrl": ""
+    },
+    {
+      "id": "vexanium-portal",
+      "name": "Vexanium Portal",
+      "subtitle": "Official docs & developer tools",
+      "category": "Tools",
+      "url": "https://vexanium.com",
+      "icon": "resources",
+      "iconUrl": ""
+    }
+  ]
+}
