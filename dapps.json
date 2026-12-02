@@ -8,12 +8,12 @@
     "Tools"
   ],
   "featured": {
-    "id": "vexswap",
+    "id": "vexbridge",
     "eyebrow": "FEATURED · DEFI",
-    "title": "VexSwap DEX",
-    "description": "Instant token swaps on Vexanium with zero gas fees.",
+    "title": "Vexanium Bridge",
+    "description": "Bridge Vexanium Native <-> VEX EVM.",
     "category": "DeFi",
-    "url": "https://vexswap.io",
+    "url": "https://brdige.vexascan.com",
     "iconUrl": ""
   },
   "ecosystem": [
